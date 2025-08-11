@@ -1,0 +1,222 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Guide to Sexual Health</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #fff;
+        }
+        header {
+            background-color: #333;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 10px 20px;
+            flex-wrap: wrap;
+        }
+        header h1 {
+            font-size: 22px;
+            font-family: cursive;
+            margin: 0;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 20px;
+        }
+        nav li {
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        nav li:hover {
+            text-decoration: underline;
+        }
+        .search-box {
+            margin-top: 10px;
+        }
+        .search-box input[type="text"] {
+            padding: 8px;
+            font-size: 14px;
+            border-radius: 4px;
+            border: 1px solid #ccc;
+            width: 200px;
+        }
+        .search-box input[type="submit"] {
+            padding: 8px 12px;
+            font-size: 14px;
+            background-color: #f04d4d;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        .search-box input[type="submit"]:hover {
+            background-color: #d13a3a;
+        }
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 20px;
+        }
+        .text-section {
+            flex: 1 1 45%;
+            font-size: 16px;
+            line-height: 1.6;
+            color: #333;
+        }
+        .image-section {
+            flex: 1 1 45%;
+        }
+        .image-section img {
+            width: 100%;
+            border-radius: 8px;
+        }
+        footer {
+            background-color: #111;
+            color: white;
+            padding: 20px;
+            font-size: 14px;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+        }
+        .footer-links div h4 {
+            margin-bottom: 10px;
+        }
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 6px;
+        }
+        .footer-links a:hover {
+            text-decoration: underline;
+        }
+        /* Contact and Social Section */
+        .contact-social {
+            text-align: center;
+            margin-top: 20px;
+        }
+        .contact-social h4 {
+            margin-bottom: 10px;
+        }
+        .social-icons img {
+            width: 30px;
+            margin: 0 10px;
+            vertical-align: middle;
+        }
+        /* Search Highlight */
+        .highlight {
+            background-color: yellow;
+            color: black;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>A Guide to Sexual Health</h1>
+    <nav>
+        <ul>
+            <li>Home</li>
+            <li><a href="topics.html"
+style="color;white;
+text-decoration:none;">Topics</a></li>
+            <li><a href="academic.html"
+style="color:white;
+text-decoration:none;">Academic</a></li>
+            <li><a href="alerts.html">Alerts</a></li>
+        </ul>
+    </nav>
+    <!-- ✅ Local Search Bar -->
+    <div class="search-box">
+        <form id="searchForm">
+            <input type="text" id="searchInput" placeholder="Search on page...">
+            <input type="submit" value="Search">
+        </form>
+    </div>
+</header>
+
+<main class="container" id="content">
+    <section class="text-section">
+        <h2>Understanding Sexual Health</h2>
+        <p>Sexual health is a state of physical, emotional, mental, and social well-being in relation to sexuality. It is important for overall health and quality of life. This guide aims to provide essential information on safe practices, contraception, and awareness.</p>
+        <p>Our mission is to educate and empower individuals to make informed decisions about their sexual health and well-being.</p>
+    </section>
+    <section class="image-section">
+        <img src="C:\Users\Charlie\Desktop\html file\Sexual-Health.jpg.jpg" alt="Sexual Health Image">
+    </section>
+</main>
+
+<footer>
+    <div class="footer-links">
+        <div>
+            <h4>About</h4>
+            <a href="about.html">About Sexual Health</a>
+            <a href="apply.html">Join Our Team</a>
+        </div>
+        <div>
+            <h4>Support</h4>
+            <a href="help.html">Help/FAQ</a>
+            <a href="accessibilty.html">Accessibility</a>
+        </div>
+        <div>
+            <h4>Legal</h4>
+            <a href="terms.html">Terms of Services</a>
+            <a href="privacy.html">Privacy Policy</a>
+            <a href="copyright.html">Copyright Notice</a>
+        </div>
+    </div>
+
+    <!-- ✅ Contact and Social Media Section -->
+    <div class="contact-social">
+        <h4>Contact Us</h4>
+        <p>Email: guidesexualhealth@gmail.com | Phone: +63 912 345 6789</p>
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+            <a href="#"><img src="C:\Users\Charlie\Desktop\html file\OIP.jpg" alt="Facebook"></a>
+            <a href="#"><img src="C:\Users\Charlie\Desktop\html file\New-Instagram-logo.jpg" alt="Instagram"></a>
+        </div>
+    </div>
+</footer>
+
+<!-- ✅ JavaScript for Local Search -->
+<script>
+    document.getElementById('searchForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        const query = document.getElementById('searchInput').value.toLowerCase();
+        const content = document.getElementById('content, topics, academic');
+        const paragraphs = content.getElementsByTagName('p');
+        
+        // Remove old highlights
+        for (let p of paragraphs) {
+            p.innerHTML = p.innerText;
+        }
+
+        if (query.trim() !== '') {
+            for (let p of paragraphs) {
+                const text = p.innerText.toLowerCase();
+                if (text.includes(query)) {
+                    const regex = new RegExp((${query}), 'gi');
+                    p.innerHTML = p.innerText.replace(regex, '<span class="highlight">$1</span>');
+                }
+            }
+        }
+    });
+</script>
+
+</body>
+</html>
